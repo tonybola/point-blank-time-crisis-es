@@ -83,9 +83,12 @@ Cada pareja muestra el mismo fotograma en las dos versiones. Pulsa una imagen pa
 
 Necesitas una **ISO sin comprimir de tu disco japonés** de *Gunvari Collection + Time Crisis* y **4 GB libres** para guardar la copia traducida. El ZIP incluye el parche, el instalador y la documentación.
 
-| Región | Código del disco | Versión | CRC32 |
-|:--|:--|:--|:--|
-| Japón · NTSC-J | `SLPS-25165` | `1.01` | `2127C34E` |
+| Disco compatible | Datos |
+|:--|:--|
+| Región | Japón · NTSC-J |
+| Código | `SLPS-25165` |
+| Versión | `1.01` |
+| CRC32 | `2127C34E` |
 
 1. [Descarga el ZIP de la v1.2](https://github.com/tonybola/point-blank-time-crisis-es/releases/download/v1.2/Parche_Point_Blank_TC_ES_v1.2.zip) y extrae todo su contenido en una carpeta.
 2. Abre `INICIO.html` con **Chrome o Edge** en Windows o macOS. El instalador funciona en tu ordenador, incluso sin conexión.
